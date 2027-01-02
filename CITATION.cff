@@ -13,7 +13,7 @@ authors:
   - family-names: "Esnond"
     affiliation: "independent"
 version: "prerelease"
-doi: 10.5281/zenodo.25855220
+doi: 10.5281/zenodo.25855219
 date-released: "2026-10-30"
 license: ISC
 repository-code: "https://github.com/esnond/proteus"

@@ -1,6 +1,6 @@
 # proteus
 
-[![doi](https://zenodo.org/badge/DOI/10.5281/zenodo.25855220.svg)](https://doi.org/10.5281/zenodo.25855220)
+[![doi](https://zenodo.org/badge/DOI/10.5281/zenodo.25855219.svg)](https://doi.org/10.5281/zenodo.25855219)
 
 [![ci](https://github.com/esnond/proteus/actions/workflows/ci.yml/badge.svg)](https://github.com/esnond/proteus/actions/workflows/ci.yml)
 ![язык](https://img.shields.io/badge/язык-c99-blue)
@@ -153,7 +153,7 @@ sha256 всех артефактов). честные границы: репле
 
 закрыт (2026-10-30), репозиторий заморожен; научная работа доведена до revision 5 и помечена draft. итоговый отчёт:
 [docs/CLOSE.md](docs/CLOSE.md). лицензия ISC, `LICENSE`. цитируйте
-репозиторий (doi 10.5281/zenodo.25855220 (prerelease), метаданные в `CITATION.cff` и
+репозиторий (doi 10.5281/zenodo.25855219 (prerelease), метаданные в `CITATION.cff` и
 `.zenodo.json`) и первичные источники движка: Yemini et al. 2013,
 pierce-shimomura et al. 1999, Kato et al. 2015, Tsodyks and Markram 1997,
 проводка: Varshney et al. 2011.
