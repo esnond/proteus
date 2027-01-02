@@ -1,6 +1,6 @@
 # release state and provenance
 
-> historical note, closed 2026-10-30 at tag v1.0.1 and maintained only as
+> historical note, closed 2026-10-30 (pre-collapse tag v1.0.1) and maintained only as
 > provenance. the closing state and handoff live in docs/CLOSE.md; the
 > research program (not started) is docs/PLAN_V11.md.
 

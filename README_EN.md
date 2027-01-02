@@ -132,7 +132,7 @@ an author; a human is accountable for the content. details:
 
 ## status and citation
 
-closed at v1.0.3 (2026-10-30), the repository is frozen. closing report:
+closed (2026-10-30), the repository is frozen. closing report:
 [docs/CLOSE.md](docs/CLOSE.md). license ISC, see `LICENSE`. cite the
 repository (zenodo doi in preparation, metadata in `CITATION.cff` and
 `.zenodo.json`) and the engine's primary sources: Yemini et al. 2013,

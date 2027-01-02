@@ -1,17 +1,21 @@
 # vendored petri engine
 
-source: https://github.com/esnond/elegans (local working copy
-/home/esnond/elegans), mit license, see LICENSE in this directory.
+source: https://github.com/esnond/petri, mit license, see LICENSE in this
+directory.
 
-vendored commit: 42d5062 (2026-10-29, the v1.2 experiment line; v1.0.1
-is the last tagged release upstream). this is the full varshney wiring
-core: 279 somatic neurons from data/varshney_full.csv (vendored at
-src/petri/data/, sha256 7aa6fadac02e4ede...), avb slow command layer,
-eight alplm muscles. upstream v1.0.1 errata (phantom pulse, noise_scale
-data path) are part of this tree.
+vendored commit: 42d5062 (2026-10-29, the v1.2 experiment line, from the
+pre-collapse petri history). the public petri repository carries one
+tag, prerelease (82d0320): the release state was collapsed into a
+single commit before publication, so 42d5062 is not resolvable in a
+fresh petri clone (see the note on history in the petri README). this
+is the full varshney wiring core: 279 somatic neurons from
+data/varshney_full.csv (vendored at src/petri/data/, sha256
+7aa6fadac02e4ede...), avb slow command layer, eight alplm muscles.
+upstream v1.0.1 era errata (phantom pulse, noise_scale data path) are
+part of this tree.
 
-changed files vs the previous vendor point (b436adb): sim.c, sim.h,
-neuron.c, config.h; everything else stayed byte identical.
+changed files vs the previous vendor point (b436adb, pre-collapse):
+sim.c, sim.h, neuron.c, config.h; everything else stayed byte identical.
 
 proteus consumes the engine through its public headers and state,
 nothing in src/petri is edited. one runtime adjustment remains, done

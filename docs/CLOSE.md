@@ -1,6 +1,6 @@
 # proteus, closing report, 2026-10-30
 
-**status: closed** at tag `v1.0.1`. the repository is frozen; no further
+**status: closed**. the repository is frozen; no further (the closure tag v1.0.1 belongs to the pre-collapse history, see the note on history)
 runs are planned. everything below is written for whoever opens this repo
 next, including me in six months.
 
